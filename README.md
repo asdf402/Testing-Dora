@@ -2,8 +2,6 @@
 
 A C# test automation project designed to practice browser-based functional and end-to-end testing with Playwright and xUnit.
 
-You can find the tests on the branch submission.
-
 ## Project Objective
 
 The goal is to evaluate the functionality of the [Aurora's Emporium](https://emporium.deno.dev/) web application through automated browser interactions. This repository contains the test suite, not the application itself.
